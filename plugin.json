@@ -1,0 +1,12 @@
+{
+  "name": "codex-bridge",
+  "displayName": "Codex Bridge",
+  "version": "0.3.0",
+  "description": "Send crisp, anti-stall tasks to local Codex CLI or existing Codex desktop threads, check thread bloat, archive/unarchive sessions, and read back verified responses from local rollout logs.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "列出最近的 Codex 桌面端会话",
+    "向指定的 codex://threads/<ID> 会话发送消息并等待回复",
+    "让 Codex CLI 非交互执行一个代码审查任务"
+  ]
+}
