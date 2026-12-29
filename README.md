@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Codex Bridge Logo" width="128" />
+</p>
+
 # Codex Bridge
 
 一个轻量的 Antigravity 插件，用于在本机打通 **Antigravity ↔ Codex（CLI / 桌面端共享会话）** 的双向协作。
